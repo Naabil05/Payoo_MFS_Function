@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payoo - Home</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      .outfit-font {
+        font-family: "Outfit", sans-serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+      }
+    </style>
+  </head>
+  <body class="outfit-font w-full lg:w-full">
+    <main class="flex justify-center">
+      <div class="mockup-phone bg-base-200">
+        <div class="mockup-phone-camera"></div>
+        <div class="mockup-phone-display grid place-content-center">
+          <!-- Available Balance -->
+          <div class="px-3 pt-6">
+            <div class="flex justify-between items-center">
+              <div class="stats flex items-center">
+                <img class="w-12" src="assets/Group.png" alt="" />
+                <div class="stat px-2">
+                  <div id="current-balance" class="text-2xl font-extrabold">
+                    9400
+                  </div>
+                  <div class="stat-desc text-[#08080880]">
+                    Available Balance
+                  </div>
+                </div>
+              </div>
+              <div class="">
+                <button
+                  class="btn flex items-center gap-2 rounded-lg text-[#08080880]"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    class="size-6 text-[#666768]"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M8.25 9V5.25A2.25 2.25 0 0 1 10.5 3h6a2.25 2.25 0 0 1 2.25 2.25v13.5A2.25 2.25 0 0 1 16.5 21h-6a2.25 2.25 0 0 1-2.25-2.25V15m-3 0-3-3m0 0 3-3m-3 3H15"
+                    />
+                  </svg>
+                  Log Out
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="px-4">
+            <!-- Actions button title -->
+            <div>
+              <h1 class="text-[#080808] text-2xl font-bold pb-3">
+                🔥 Welcome to Payooo!
+              </h1>
+              <p class="text-[#08080880] text-sm font-normal pb-6">
+                Enjoy easy and convenient financial services with us. Cashout
+                charge is low and
+              </p>
+            </div>
+            <!-- User Actions Button -->
+            <div class="grid grid-cols-3 gap-3">
+              <button
+                id="btn-show-addMoney"
+                class="border border-[#0808081A] flex flex-col px-2 py-4 justify-center items-center rounded-lg shadow-md bg-white hover:bg-violet-600 active:bg-violet-800 active: hover:text-white focus:outline-none focus:ring focus:ring-violet-300 ..."
+              >
+                <img src="assets/wallet1.png" alt="" /> Add Money
+              </button>
+              <button
+                id="btn-show-cashout"
+                class="border border-[#0808081A] flex flex-col px-2 py-4 justify-center items-center rounded-lg shadow-md bg-white hover:bg-violet-600 active:bg-violet-800 active: hover:text-white focus:outline-none focus:ring focus:ring-violet-300 ..."
+              >
+                <img src="assets/send1.png" alt="" /> Cash Out
+              </button>
+              <button
+                class="border border-[#0808081A] flex flex-col px-1 py-4 justify-center items-center rounded-lg shadow-md bg-white hover:bg-violet-600 active:bg-violet-800 active: hover:text-white focus:outline-none focus:ring focus:ring-violet-300 ..."
+              >
+                <img src="assets/money1.png" alt="" /> Transfer Money
+              </button>
+              <button
+                class="border border-[#0808081A] flex flex-col px-2 py-7 justify-center items-center rounded-lg shadow-md bg-white hover:bg-violet-600 active:bg-violet-800 active: hover:text-white focus:outline-none focus:ring focus:ring-violet-300 ..."
+              >
+                <img src="assets/bonus1.png" alt="" /> Get Bonus
+              </button>
+              <button
+                class="border border-[#0808081A] flex flex-col px-2 py-7 justify-center items-center rounded-lg shadow-md bg-white hover:bg-violet-600 active:bg-violet-800 active: hover:text-white focus:outline-none focus:ring focus:ring-violet-300 ..."
+              >
+                <img src="assets/purse1.png" alt="" /> Pay Bill
+              </button>
+              <button
+                class="border border-[#0808081A] flex flex-col px-2 py-4 justify-center items-center rounded-lg shadow-md bg-white hover:bg-violet-600 active:bg-violet-800 active: hover:text-white focus:outline-none focus:ring focus:ring-violet-300 ..."
+              >
+                <img src="assets/transaction1.png" alt="" /> Transactions
+              </button>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- add money form start -->
+          <div id="addMoney-form" class="">
+            <h2 class="text-[#080808] text-lg font-bold px-18 pb-2">
+              Add Money
+            </h2>
+            <div class="hero bg-base-200">
+              <div class="flex-col">
+                <div
+                  class="card bg-base-100 w-full max-w-sm shrink-0 shadow-lg"
+                >
+                  <div class="card-body p-4">
+                    <fieldset class="fieldset">
+                      <label class="label text-[#080808] font-medium"
+                        >Amount to Add</label
+                      >
+                      <input
+                        id="add-money"
+                        type="text"
+                        class="input"
+                        placeholder="Add Amount"
+                      />
+                      <label class="label text-[#080808] font-medium"
+                        >Pin Number</label
+                      >
+                      <input
+                        id="pin-number"
+                        type="password"
+                        class="input"
+                        placeholder="Enter 4 digit Pin Number"
+                        autocomplete="off"
+                      />
+                      <div id="error-message">
+                        <!-- <p>Invalid pin. Please Try Again</p> -->
+                      </div>
+                      <button id="btn-add-money" class="btn btn-neutral mt-4">
+                        Add Money
+                      </button>
+                    </fieldset>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- add Money end -->
+
+          <!-- cash Out form start -->
+          <div id="cashout-form" class="hidden">
+            <h2 class="text-[#080808] text-lg font-bold px-18 pb-2">
+              Cash Out
+            </h2>
+            <div class="hero bg-base-200">
+              <div class="flex-col">
+                <div
+                  class="card bg-base-100 w-full max-w-sm shrink-0 shadow-lg"
+                >
+                  <div class="card-body p-4">
+                    <fieldset class="fieldset">
+                      <label class="label text-[#080808] font-medium"
+                        >Amount to Withdraw</label
+                      >
+                      <input
+                        id="cashout-money"
+                        type="text"
+                        class="input"
+                        placeholder="Amount"
+                      />
+                      <label class="label text-[#080808] font-medium"
+                        >Pin Number</label
+                      >
+                      <input
+                        id="pin"
+                        type="password"
+                        class="input"
+                        placeholder="Enter 4 digit Pin Number"
+                        autocomplete="off"
+                      />
+                      <div id="error-message">
+                        <!-- <p>Invalid pin. Please Try Again</p> -->
+                      </div>
+                      <button
+                        id="btn-cashout-money"
+                        class="btn btn-neutral mt-4"
+                      >
+                        Cash Out
+                      </button>
+                    </fieldset>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- cash Out end -->
+        </div>
+      </div>
+    </main>
+    <script src="js/utilities.js"></script>
+    <script src="js/addMoney.js"></script>
+  </body>
+</html>

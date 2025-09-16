@@ -1,0 +1,1 @@
+// write a common function
